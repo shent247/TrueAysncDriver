@@ -1,0 +1,8 @@
+--find-links https://download.pytorch.org/whl/torch_stable.html
+--find-links https://data.pyg.org/whl/torch-1.13.1+cu116.html
+
+torch==1.13.1+cu116
+torchaudio==0.13.1+cu116
+torchmetrics==1.0.3
+torchvision==0.14.1+cu116
+
